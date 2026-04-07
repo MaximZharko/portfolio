@@ -525,7 +525,7 @@ textarea:focus-visible {
   font-size: clamp(46px, 3.2vw, 64px);
   line-height: 0.74;
   letter-spacing: 0.02em;
-  transform: rotate(-8deg) translateY(96px);
+  transform: rotate(-8deg) translateY(26px) translateX(-100px);
   -webkit-text-stroke: 1.5px rgba(var(--ink-rgb), 0.38);
   text-shadow: 10px 10px 0 rgba(var(--accent-rgb), 0.08);
 }
