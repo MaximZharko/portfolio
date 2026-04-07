@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxim Zharko Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700;900&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#about">about</a>
+      <a href="#work">work</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section home" aria-labelledby="home-title">
+      <div class="bg"></div>
+      <div class="section-frame">
+        <div class="hero">
+          <div class="hero-stack">
+            <p class="name-shadow" aria-hidden="true">WHO ARE YOU</p>
+            <h1 id="home-title" class="name">MAXIM ZHARKO</h1>
+            <p class="designer">GRAPHIC DESIGNER</p>
+          </div>
+        </div>
+
+        <div class="info">
+          <p>serial no. 0021</p>
+          <p>based in Saint Petersburg</p>
+          <p>digital / graphic / visual</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="bg"></div>
+      <div class="section-frame">
+        <h2 id="about-title" class="section-title">ABOUT</h2>
+
+        <div class="about-grid">
+          <div class="work-column" aria-hidden="true">
+            WORK<br>
+            WORK<br>
+            WORK<br>
+            WORK<br>
+            WORK<br>
+            WORK<br>
+            WORK
+          </div>
+
+          <div class="about-copy">
+            <div class="focus1" aria-hidden="true">FOCUS ON CHAOS</div>
+
+            <p> I am a graphic designer based in Saint Petersburg, specializing in creating visually harmonious, balanced, and well-thought-out design solutions. In my work, I pay close attention to composition, typography, color, and visual hierarchy, ensuring that every element is not only aesthetically appealing but also functionally meaningful.
+For me, design is more than just a visual layer — it is a tool for communication between a brand and its audience. That is why I focus on creating projects that are easy to understand, build trust, and effectively achieve their goals. I strive to find a balance between creativity and practicality, delivering solutions that work in real-world contexts and bring tangible results.</p>
+
+			<p>In my workflow, I carefully analyze the task, context, and target audience in order to develop the most relevant and precise visual solution. It is important to me that design is not only attractive but also logical, consistent, and user-friendly.</p>
+			
+            <p>Currently, I am studying at Saint Petersburg State University of Industrial Technologies and Design (2022–2026), where I continue to develop my professional skills, explore modern design trends, and deepen my understanding of visual communication. My academic experience allows me to approach projects systematically while expanding my creative toolkit.</p>
+			
+            <p>I am open to new projects, collaborations, and professional growth opportunities. I am particularly interested in working with brands that aim to communicate clearly, expressively, and effectively with their audience. I am ready to contribute to both short-term tasks and long-term projects, helping to create strong and impactful visual solutions.</p>
+
+            <div class="focus2" aria-hidden="true">AND STRUCTURED</div>
+          </div>
+
+          <div class="about-info">
+            <p>nice to meet you</p>
+            <p>experience 3+ years</p>
+            <p>tools figma / ps / ai</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work" aria-labelledby="work-title">
+      <div class="bg"></div>
+      <div class="section-frame">
+        <h2 id="work-title" class="section-title">WORK</h2>
+
+        <div class="work-gallery">
+          <article class="project-card card-1">
+            <a class="project-image" href="work1.html">
+              <img src="images/work1.jpg" alt="Постер проекта Work 1">
+            </a>
+            <a class="project-link" href="work1.html">WORK 1</a>
+          </article>
+
+          <article class="project-card card-2">
+            <a class="project-image" href="work2.html">
+              <img src="images/work2.jpg" alt="Постер проекта Work 2">
+            </a>
+            <a class="project-link" href="work2.html">WORK 2</a>
+          </article>
+
+          <article class="project-card card-3">
+            <a class="project-image" href="work3.html">
+              <img src="images/work3.jpg" alt="Постер проекта Work 3">
+            </a>
+            <a class="project-link" href="work3.html">WORK 3</a>
+          </article>
+
+          <article class="project-card card-4">
+            <a class="project-image" href="work4.html">
+              <img src="images/work4.jpg" alt="Визитка проекта Work 4">
+            </a>
+            <a class="project-link" href="work4.html">WORK 4</a>
+          </article>
+
+          <article class="project-card card-5">
+            <a class="project-image" href="work5.html">
+              <img src="images/work5.jpg" alt="Логотип проекта Work 5">
+            </a>
+            <a class="project-link" href="work5.html">WORK 5</a>
+          </article>
+        </div>
+
+        <div class="work-info">branding / graphic / 2025</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="bg"></div>
+      <div class="section-frame">
+        <h2 id="contact-title" class="section-title">CONTACT</h2>
+
+        <div class="contact-layout">
+          <p class="contact-sub">LET'S WORK<br>TOGETHER</p>
+
+          <form class="form">
+            <div class="form-row">
+              <label class="field">
+                <span class="sr-only">First name</span>
+                <input type="text" name="first-name" placeholder="First name" autocomplete="given-name">
+              </label>
+
+              <label class="field">
+                <span class="sr-only">Second name</span>
+                <input type="text" name="second-name" placeholder="Second name" autocomplete="family-name">
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="sr-only">Email</span>
+              <input type="email" name="email" placeholder="Email" autocomplete="email">
+            </label>
+
+            <label class="field">
+              <span class="sr-only">Message</span>
+              <textarea name="message" placeholder="Message"></textarea>
+            </label>
+
+            <button type="submit">SEND</button>
+          </form>
+
+          <div class="contacts">
+            <p>email:</p>
+            <p>fogvilka@gmail.com</p>
+            <p>telegram:</p>
+            <p>@ilikeeatmeet</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
