@@ -1,0 +1,26 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mockupGradient" x1="240" y1="120" x2="1360" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEE4D7"/>
+      <stop offset="1" stop-color="#C9BBA9"/>
+    </linearGradient>
+    <pattern id="mockupGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#16100F" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#mockupGradient)"/>
+  <rect width="1600" height="1000" fill="url(#mockupGrid)"/>
+  <rect x="120" y="110" width="1360" height="780" rx="18" fill="#F6EFE5" stroke="#16100F" stroke-width="8"/>
+  <rect x="180" y="170" width="1240" height="660" rx="12" fill="none" stroke="#A8231C" stroke-opacity="0.7" stroke-width="6" stroke-dasharray="20 14"/>
+  <path d="M260 690L560 420L760 580L1020 320L1340 690" stroke="#16100F" stroke-opacity="0.5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="560" cy="420" r="26" fill="#A8231C"/>
+  <circle cx="760" cy="580" r="26" fill="#A8231C"/>
+  <circle cx="1020" cy="320" r="26" fill="#A8231C"/>
+  <text x="800" y="500" text-anchor="middle" fill="#16100F" font-family="'Space Mono', monospace" font-size="82" font-weight="700" letter-spacing="8">
+    MOCKUP
+  </text>
+  <text x="800" y="590" text-anchor="middle" fill="#615344" font-family="'Space Mono', monospace" font-size="32" letter-spacing="4">
+    replace with final project render
+  </text>
+</svg>
